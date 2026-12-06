@@ -1,0 +1,5 @@
+# Giữ nguyên byte của dữ liệu, mã nguồn và các tệp có SHA-256 trong báo cáo.
+* -text
+
+*.pdf binary
+*.zip binary

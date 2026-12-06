@@ -1,0 +1,8 @@
+# Bản báo cáo nháp trước khi hoàn thiện văn phạm và mở rộng corpus.
+bao_cao/Bao_cao_DCG_ban_thao.*
+
+# Tệp biên dịch và tệp tạm trên máy.
+*.qlf
+*.bak
+*.tmp
+Thumbs.db
